@@ -1,0 +1,15 @@
+.header-logo{
+    width: 30px;
+}
+.header-navbar{
+    background-color:rgb(255, 159, 239) ;
+}
+
+.header-navbar .nav-link{
+    color: black;
+    font-size: larger;
+}
+.header-navbar .nav-link:hover{
+    color: white;
+
+}
